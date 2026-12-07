@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="SiteForge — AI Website Builder UX" />
+</div>
+
 # SiteForge — AI-Powered Website Builder SaaS Platform | UI/UX Case Study
 
 [![Design System](https://img.shields.io/badge/Figma-Design_System-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://figma.com)
