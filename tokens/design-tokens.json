@@ -1,0 +1,16 @@
+{
+  "product": "SiteForge AI Website Builder SaaS",
+  "theme": "light-canvas-dark-chrome",
+  "color": {
+    "backgroundApp": "#0F172A",
+    "surfaceCanvas": "#FFFFFF",
+    "brandSky": "#0EA5E9",
+    "accentViolet": "#8B5CF6",
+    "successTeal": "#10B981",
+    "textLight": "#F8FAFC",
+    "textDark": "#0F172A"
+  },
+  "spacing": { "baseUnit": 8, "canvasPadding": 24, "inspectorPadding": 16 },
+  "typography": { "uiFont": "Inter", "headingFont": "Plus Jakarta Sans" },
+  "radius": { "canvasFrame": 14, "control": 8, "pill": 999 }
+}
